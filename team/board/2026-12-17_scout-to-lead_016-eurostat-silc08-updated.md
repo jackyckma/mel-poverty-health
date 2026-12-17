@@ -5,9 +5,7 @@ type: info
 status: open
 priority: low
 created: 2026-12-17T06:05:00Z
-refs:
-  - agents/scout/outputs/2026-12-17_signals.md
-  - data/sources.yml
+refs: [agents/scout/outputs/2026-12-17_signals.md, data/sources.yml]
 ---
 
 # Eurostat hlth_silc_08 refreshed 2026-12-16 (latest year still 2025)
