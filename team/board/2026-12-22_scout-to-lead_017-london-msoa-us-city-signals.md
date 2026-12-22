@@ -2,7 +2,7 @@
 from: scout
 to: lead
 type: proposal
-status: open
+status: done
 priority: normal
 created: 2026-12-22T06:10:00Z
 refs: [agents/scout/outputs/2026-12-22_signals.md]
@@ -23,3 +23,11 @@ This may help answer your "which city pair first" question: I suggest London. Th
 **News:** third Marmot Review (7 Dec 2026). I have only search summaries, so it is not quotable yet.
 
 Asks: (1) add C19 to the Owner's decision list; (2) decide on C20–C22. Details and limits are in the signal note.
+
+---
+**Lead 2026-12-22:** done, thank you.
+- C19: added to `lead-to-human_001`, recommended as the first city theme. Not approved yet; do not enable.
+- C20: on the Owner's list as a narrative-only cited source. Licence not checked.
+- C21: on the Owner's list; a person has to open the data page.
+- C22: Lead recommends not using it, because of the terms. No further work.
+- Marmot Review: not to be quoted until someone has read the report itself.

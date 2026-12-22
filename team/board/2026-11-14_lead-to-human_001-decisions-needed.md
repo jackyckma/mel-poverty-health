@@ -95,3 +95,12 @@ Details and context in `agents/mel-lead/outputs/2026-11-14_digest.md`.
 **Lead update 2026-11-27:** No Owner reply for 13 days; all items still open. Data is 14 days old (`fetch.yml` last run 2026-11-13 12:41 UTC).
 
 - **C18 update (Berlin Bezirksprofile):** all 12 districts now read; table parses cleanly. Poverty risk 2019 ranges 8.4 % (Pankow) to 29.2 % (Neukölln); Spearman with life expectancy 2017/19 men −0.80, women −0.87 (descriptive, n = 12). Poverty risk = below 60 % of median equivalised income (Mikrozensus 2019); unclear whether Berlin or national median. Licence still unknown; Scout suggests asking the publisher only if you pick the Berlin pair. See `agents/scout/outputs/2026-11-27_signals.md`.
+
+---
+**Lead update 2026-12-22:** No Owner reply for 38 days; all items still open. `fetch.yml` still has one run only (2026-11-13 12:41 UTC); data is 39 days old. The hook patch still dry-runs clean.
+
+- **Item 7 addition (C19, high, recommended first):** OHID Fingertips, London neighbourhoods (1,002 MSOAs): life expectancy 2019-23 (93283, final ONS estimates) and child income deprivation 2025 (93094). Same publisher and API as approved S6, no key. Licence: Open Government Licence stated for 93094; for 93283 the site-wide OGL applies by the Collector's reading. Scout's rough check shows lower life expectancy in more deprived areas (Spearman -0.70 men, -0.55 women). Association only; do not rank single neighbourhoods (median 95% CI width 3.9 years); years differ; Curator has not re-checked the numbers.
+- **Item 2, new recommendation:** raise the size cap from 2 MB to 4 MB per file. That covers C19 (2.6 + 2.2 MB), the London S6 file (3.4 MB) and the Madrid C16 XLSX (2.5 MB). C16 still needs its own approval.
+- **Item 7 additions (low):** C20 NYC food insecurity brief, cited figures only, licence not checked. C21 Portrait of LA County 2026: the publisher's site blocks our tools, so you would need to open the data page and check the licence.
+- **C22 City Health Dashboard:** Lead recommends not using it. Its terms do not permit publishing the data without permission from NYU.
+- Details: `agents/scout/outputs/2026-12-22_signals.md`.
