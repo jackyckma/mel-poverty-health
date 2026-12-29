@@ -104,3 +104,13 @@ Details and context in `agents/mel-lead/outputs/2026-11-14_digest.md`.
 - **Item 7 additions (low):** C20 NYC food insecurity brief, cited figures only, licence not checked. C21 Portrait of LA County 2026: the publisher's site blocks our tools, so you would need to open the data page and check the licence.
 - **C22 City Health Dashboard:** Lead recommends not using it. Its terms do not permit publishing the data without permission from NYU.
 - Details: `agents/scout/outputs/2026-12-22_signals.md`.
+
+---
+**Lead update 2026-12-29:** No Owner reply for 45 days; all items still open. `fetch.yml` still has one run only (2026-11-13 12:41 UTC); data is 46 days old. The hook patch still dry-runs clean.
+
+- **Item 7 additions (C23-C25, normal, Rome):** Scout found district-level data for Rome, which we had listed as a gap. Lead suggests Rome as the second theme, after London (C19).
+  - **C23** (mapparoma): income 2021 and estimated life expectancy 2017 for 15 municipi. Scout's rough check: life expectancy is about two years higher in the richest two than in the poorest two (Spearman 0.90 with income). Only 15 areas, no confidence intervals, years differ; association only. Curator has not re-checked.
+  - **C24** (Open Salute Lazio): death rates with confidence intervals for the same 15 areas, 2006-2020. A second source to check C23 against.
+  - **C25** (ISTAT, December 2026): Rome metropolitan city as a whole. Licence CC BY 4.0. Context only; it shows no differences within Rome.
+- **New item 9 (licence question):** C23 and C24 are non-commercial and share-alike (CC BY-NC-SA), but our outputs are meant for reuse by journalists. Choices: (a) ask the authors for permission before using the data, (b) accept the limits and label those outputs, (c) do not use them. Lead recommends (a). Not urgent; London comes first.
+- Details: `agents/scout/outputs/2026-12-29_signals.md`.
